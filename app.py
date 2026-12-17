@@ -102,7 +102,7 @@ def badge(level, learner=None):
     if not level:
         return ""
     warn = " ⚠" if above(level, learner) else ""
-    style = f"background:{COLOUR[level]};border-radius:9px;padding:0 7px;font-size:85%;white-space:nowrap"
+    style = f"background:{COLOUR[level]};color:#222;border-radius:9px;padding:0 7px;font-size:85%;white-space:nowrap"
     if warn:
         style += ";outline:2px solid #b3261e"
     return f'<span style="{style}">{LEVEL_NAME[level]}{warn}</span>'
@@ -149,8 +149,10 @@ def group(words, edits):
 def point_html(pid, learner):
     p = POINTS.get(pid, {})
     lv = p.get("level")
-    tip = html.escape(p.get("text", ""), quote=True)
-    return (f'<span title="{tip}">{pid} {html.escape(p.get("title", ""))}</span> '
+    # the entry in the standard: its level and section, then its text
+    tip = " · ".join(x for x in (LEVEL_NAME.get(lv, ""), p.get("section", "")) if x)
+    tip = html.escape(tip + ("\n" + p["text"] if p.get("text") else ""), quote=True)
+    return (f'<span class="pace-pt" data-tip="{tip}">{pid} {html.escape(p.get("title", ""))}</span> '
             f'{badge(lv, learner)}')
 
 
@@ -168,7 +170,7 @@ def grammar_html(f, learner):
     body = "".join(f"<div style='margin-left:1em'>Grammar point {point_html(p, None)}</div>" for p in pts)
     gl = f.get("GLEVEL")
     if gl in RANK and above(gl, learner):
-        body += (f"<div style='color:#b3261e'>⚠ Taught from {LEVEL_NAME[gl]}, above the learner's level"
+        body += (f"<div class='pace-warn'>⚠ Taught from {LEVEL_NAME[gl]}, above the learner's level"
                  "</div>")
     return f"<div><b>{html.escape(head)}</b></div>{body}"
 
@@ -213,7 +215,7 @@ def item_card(it, learner):
         if not g and w:
             what = "<div>Word choice (no grammar point)</div>" + w
     return (f"<div style='border:1px solid #ddd;border-radius:8px;padding:8px 10px;margin:6px 0'>"
-            f"<div style='font-size:110%'><span style='color:#666'>{it['n']}.</span> {title}</div>"
+            f"<div style='font-size:110%'><span class='pace-dim'>{it['n']}.</span> {title}</div>"
             f"<div style='font-size:92%;margin-top:3px;line-height:1.7'>{what}</div></div>")
 
 
@@ -230,11 +232,11 @@ def sentence_html(words, items):
             if ed["e"] < pos:
                 continue
             if ed["old"]:
-                out.append(f"<del style='color:#b3261e'>{html.escape(ed['old'])}</del>")
+                out.append(f"<del class='pace-del'>{html.escape(ed['old'])}</del>")
             if ed["new"]:
-                out.append(f"<ins style='color:#1b6e2a;text-decoration:none;font-weight:bold;"
-                           f"border-bottom:2px solid #1b6e2a'>{html.escape(ed['new'])}</ins>")
-            out.append(f"<sup style='color:#666'>{n}</sup>")
+                out.append(f"<ins class='pace-ins' style='text-decoration:none;font-weight:bold;"
+                           f"border-bottom:2px solid currentColor'>{html.escape(ed['new'])}</ins>")
+            out.append(f"<sup class='pace-dim'>{n}</sup>")
             pos = max(pos, ed["e"])
         if k < n_words and k >= pos:
             out.append(html.escape(words[k]))
@@ -275,7 +277,7 @@ def render(learner, level, *boxes):
         punc = [it for it in items if not it.get("move") and it["type"].endswith(":ORTH:punc")]
         body = "".join(item_card(it, level) for it in items if it not in punc)
         if punc:
-            body += ("<div style='font-size:92%;color:#444;margin:6px 2px'>Punctuation: "
+            body += ("<div class='pace-dim' style='font-size:92%;margin:6px 2px'>Punctuation: "
                      + "; ".join(f"{it['n']}. {change_title(it)}" for it in punc) + "</div>")
         body = body or "<p>No change: the sentence is left as it is.</p>"
         cards.append(f"<div style='flex:1;min-width:320px;max-width:640px'>"
@@ -293,7 +295,7 @@ def render(learner, level, *boxes):
             "grammar points is taught from the earliest of them.</p>"
             if level else "<p style='font-size:90%'>Set the learner's level to flag what lies above it.</p>")
     html_out = (f"{note}{table}<div style='display:flex;gap:24px;flex-wrap:wrap'>{''.join(cards)}</div>"
-                f"<p style='font-size:85%;color:#555;margin-top:10px'>Levels of GF 0025-2021: {legend}. "
+                f"<p class='pace-dim' style='font-size:85%;margin-top:10px'>Levels of GF 0025-2021: {legend}. "
                 "Hover over a grammar point to see its entry in the standard.</p>")
     return html_out, "\n\n".join(m2)
 
@@ -368,7 +370,15 @@ EXAMPLES = [
 ]
 LEVEL_CHOICES = ["not set"] + LEVELS[:7]
 
-CSS = "table th{background:#f3f3f3;text-align:left} table td,table th{border-bottom:1px solid #e3e3e3}"
+# Fixed light backgrounds get a fixed dark text colour, and the marks have a lighter variant, so the page
+# also reads in Gradio's dark mode. The entry of a grammar point appears when the pointer is over it.
+CSS = ("table th{background:#f3f3f3;color:#222;text-align:left} table td,table th{border-bottom:1px solid #e3e3e3} "
+       ".pace-del,.pace-warn{color:#b3261e} .pace-ins{color:#1b6e2a} .pace-dim{color:color-mix(in srgb,currentColor 70%,transparent)} "
+       ".dark .pace-del,.dark .pace-warn{color:#ff8a80} .dark .pace-ins{color:#7bd88f} "
+       ".pace-pt{position:relative;border-bottom:1px dotted currentColor;cursor:help} "
+       ".pace-pt:hover::after{content:attr(data-tip);position:absolute;left:0;top:1.7em;z-index:50;"
+       "white-space:pre-line;width:max-content;max-width:340px;background:#222;color:#fff;padding:6px 9px;"
+       "border:1px solid #888;border-radius:6px;font-size:95%;line-height:1.5;font-weight:normal}")
 
 with gr.Blocks(title="PACE: Proficiency-Aware Correction Explorer") as demo:
     gr.Markdown("## PACE: Proficiency-Aware Correction Explorer\n"
