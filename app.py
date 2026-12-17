@@ -372,9 +372,13 @@ LEVEL_CHOICES = ["not set"] + LEVELS[:7]
 
 # Fixed light backgrounds get a fixed dark text colour, and the marks have a lighter variant, so the page
 # also reads in Gradio's dark mode. The entry of a grammar point appears when the pointer is over it.
-CSS = ("table th{background:#f3f3f3;color:#222;text-align:left} table td,table th{border-bottom:1px solid #e3e3e3} "
-       ".pace-del,.pace-warn{color:#b3261e} .pace-ins{color:#1b6e2a} .pace-dim{color:color-mix(in srgb,currentColor 70%,transparent)} "
-       ".dark .pace-del,.dark .pace-warn{color:#ff8a80} .dark .pace-ins{color:#7bd88f} "
+# The colours are marked !important because Gradio's own rule for text in HTML output otherwise wins
+# when the page is rendered on the server, as it is on Hugging Face Spaces.
+CSS = ("table th{background:#f3f3f3;color:#222!important;text-align:left} table td,table th{border-bottom:1px solid #e3e3e3} "
+       ".pace-del,.pace-warn{color:#b3261e!important} .pace-ins{color:#1b6e2a!important} "
+       ".pace-dim{color:color-mix(in srgb,currentColor 70%,transparent)!important} "
+       ".dark .pace-del{color:#ff8a80!important} .dark .pace-warn{color:#ff8a80!important} "
+       ".dark .pace-ins{color:#7bd88f!important} "
        ".pace-pt{position:relative;border-bottom:1px dotted currentColor;cursor:help} "
        ".pace-pt:hover::after{content:attr(data-tip);position:absolute;left:0;top:1.7em;z-index:50;"
        "white-space:pre-line;width:max-content;max-width:340px;background:#222;color:#fff;padding:6px 9px;"
