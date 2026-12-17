@@ -22,7 +22,7 @@ The rules and the data are described in [`pace_zh/zh/README.md`](pace_zh/zh/READ
 ## Install
 
 ```
-pip install git+https://github.com/<org>/pace-zh
+pip install git+https://github.com/open-writing-evaluation/pace-zh
 ```
 
 or, from a copy of this repository, `pip install .` (add `.[viewer]` for the web viewer). Python 3.10 or later. The Stanza models are downloaded on first use; the default tagger is `gsdsimp_electra-large`, and `gsdsimp_charlm` is a faster one.
@@ -54,7 +54,7 @@ for e in a.annotate(o, c):
     print(e.to_m2())
 ```
 
-Web viewer for teachers (also online at <Hugging Face Space link>): paste a learner's sentence, up to three corrections and the learner's level, and each change is explained with its grammar point and levels, with anything above the learner's level flagged. A second tab compares the correctors in an M2 file.
+Web viewer for teachers (also online at https://huggingface.co/spaces/mengyangq/pace-zh): paste a learner's sentence, up to three corrections and the learner's level, and each change is explained with its grammar point and levels, with anything above the learner's level flagged. A second tab compares the correctors in an M2 file.
 
 ```
 pip install gradio
@@ -79,5 +79,5 @@ The code is released under the MIT license (`LICENSE`). The data files keep the 
 ## Citation
 
 ```
-<COLING 2027 citation>
+Mengyang Qiu and Jungyeul Park. 2026. PACE: A Toolkit for Profiling the Proficiency Levels of Corrections to Learner Chinese.
 ```

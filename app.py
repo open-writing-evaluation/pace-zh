@@ -28,6 +28,15 @@ from pace_zh.zh import classifier  # noqa: E402
 from pace_zh.zh.parsers import StanzaParser  # noqa: E402
 
 TAGGER = os.environ.get("PACE_TAGGER", "gsdsimp_electra-large")
+# A ZeroGPU Space on Hugging Face lends a GPU only to functions marked with spaces.GPU. The viewer
+# runs on the CPU there, so the tagger is kept off the GPU and the marked function is never called.
+ZEROGPU = os.environ.get("SPACES_ZERO_GPU", "").lower() in ("1", "t", "true")
+if ZEROGPU:
+    import spaces
+
+    @spaces.GPU
+    def _gpu_not_used():
+        return None
 SYL = os.path.join(os.path.dirname(classifier.__file__), "syllabus")
 POINTS = {}
 for line in open(os.path.join(SYL, "points.tsv"), encoding="utf-8"):
@@ -66,7 +75,7 @@ _annotator = None
 def annotator():
     global _annotator
     if _annotator is None:
-        _annotator = pace_zh.load("zh", nlp=StanzaParser({"pos": TAGGER}))
+        _annotator = pace_zh.load("zh", nlp=StanzaParser({"pos": TAGGER}, **({"use_gpu": False} if ZEROGPU else {})))
         classifier.LAYERS = 4
     return _annotator
 
@@ -379,7 +388,8 @@ with gr.Blocks(title="PACE: Proficiency-Aware Correction Explorer") as demo:
                                                 placeholder=f"Correction {k + 1}", scale=1, min_width=110))
                         boxes.append(gr.Textbox(label=f"Correction {k + 1}", value=EXAMPLES[0][3 + 2 * k], scale=3))
                 go = gr.Button("Check the corrections", variant="primary")
-                gr.Examples(EXAMPLES, [learner, level] + boxes, label="Examples from YACLC")
+                gr.Examples(EXAMPLES, [learner, level] + boxes, label="Examples from YACLC",
+                            example_labels=[e[0] for e in EXAMPLES])
             with gr.Column(scale=3, min_width=480):
                 view = gr.HTML()
                 with gr.Accordion("For researchers: M2 annotation", open=False):
