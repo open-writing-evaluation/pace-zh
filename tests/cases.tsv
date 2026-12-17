@@ -1,0 +1,139 @@
+# learner	correction	expected edits, separated by " ; "	source. Each edit: description => M2 type and code.
+# Several corrections: separated by " || " in the correction column, with their expected edits separated by " || " too. "-" expects no edit.
+# Source: "dev" for a sentence taken from, or shortened from, a MuCGEC dev sentence (development data); "made-up" for a sentence written for the test.
+# Every case also checks that each correction can be rebuilt from its edits.
+# An expected edit may end with fields in brackets, which must equal the edit's (layer 3 and 4 fields, and TO or FROM of a move):
+#   insert 把 => M:* CONST [GPOINT=3.27;GLEVEL=3]. A fifth column names the taggers with which the case is a known failure
+#   (stanza: any Stanza model; gsdsimp_charlm, gsdsimp_electra-large, LTP/base1); tests/run_tests.py fails only on other failures.
+# Descriptions are compared without spaces. Each label is the M2 type (layer 2) and the CODE (layer 3); "*" matches any tag, since the tags are the tagger's own. A move is "move X => TAG CODE".
+# Known failures with Stanza, kept because the expected edits are the right ones:
+#   中文字 -> 汉字: 字 is tagged as a classifier, so 汉|字 is not joined (function words are not joined);
+#   学习在学校 -> 在学校学习: 在 is tagged as a verb, so 学习 is the part shown as moved;
+#   有名种名样 -> 有各种各样: 有名 (famous) is one word in the learner sentence;
+#   要女朋友 -> 要给女朋友: 给 is tagged as a verb, so it is not coded as a preposition.
+# Known failures with one tagger only:
+#   也 -> 在 (gsdsimp_charlm): 在 is tagged as an adverb, so it is coded ADV, not PREP;
+#   快 -> 快要 (gsdsimp_electra-large, the default): 快要 is tagged AUX, which allows none of its classes, so it is read
+#   as 快 + 要 and coded as the modal verb 要 (the same rule that reads 就是 tagged AUX as 就 + 是).
+# These known failures are named in the fifth column.
+# With LTP Base1, 15 cases fail, mostly by its word division (都会, 一个 one word; 得很, 极了 two); README, "Taggers".
+哈尔滨,黑龙江很冷。	哈尔滨、黑龙江很冷。	replace , with 、 => R:ORTH:punc	made-up
+我都去。	我都会去。	insert 会 => M:* MOD	made-up	LTP/base1
+我已经写完了作业。	我已经写好了作业。	replace 完 with 好 => R:* COMP:result	made-up
+我成为老师。	我要成为老师。	insert 要 => M:* MOD	made-up
+我会写中文字。	我会写汉字。	replace 中文字 with 汉字 => R:* none	made-up	stanza
+他去北京。	他就会去北京。	insert 就 => M:* ? ; insert 会 => M:* MOD	made-up	LTP/base1
+他比我很高。	他比我高。	delete 很 => U:* DEG [GPOINT=1.09;GLEVEL=1;VLEVEL_ORIG=1]	made-up
+在未年的日子里，我要努力。	在未来的日子里，我要努力。	replace 未年 with 未来 => R:* none	dev
+这是我的想法。	这就是我的想法。	replace 是 with 就是 => R:* ?	made-up
+都他们去。	他们都去。	move 都 => * ? [TO=2]	made-up	LTP/base1
+我学习在学校。	我在学校学习。	move 在学校 => * PREP	made-up	stanza
+我看足球昨天。	我昨天看足球。	move 昨天 => * none	made-up
+我半天等你了。	我等你半天了。	move 半天 => * COMP:quantity	made-up	LTP/base1
+他们都明明知道吸烟的坏处。	他们明明都知道吸烟的坏处。	move 都 => * ?	dev	LTP/base1
+我们做飞机去北京。	我们坐飞机去北京。	replace 做 with 坐 => R:* none	dev
+人破坏了自然坏境。	人破坏了自然环境。	replace 坏境 with 环境 => R:ORTH:shape	dev
+我的做业很多。	我的作业很多。	replace 做业 with 作业 => R:ORTH:phon	made-up
+你说么什？	你说什么？	replace 么什 with 什么 => R:ORTH:order	made-up
+不过一分二为来看。	不过一分为二来看。	replace 一分二为 with 一分为二 => R:ORTH:order	made-up
+我去亚州旅行。	我去亚洲旅行。	replace 亚州 with 亚洲 => R:ORTH:complex [CLEVEL=7-9]	made-up
+我吸烟。	我吸过烟。	insert 过 => M:* ASP	made-up
+他跑的快。	他跑得快。	replace 的 with 得 => R:* COMP:state	made-up
+他拼命的学习。	他拼命地学习。	replace 的 with 地 => R:* STR	dev
+这么多菜，我一个人吃完吗？	这么多菜，我一个人吃得完吗？	insert 得 => M:* COMP:potential	made-up
+你试这件衣服吧。	你试试这件衣服吧。	insert 试 => M:* REDUP	made-up
+我放在桌子。	我放在桌子上。	insert 上 => M:* LOC	made-up
+我买了一个书。	我买了一本书。	replace 个 with 本 => R:* CLF	made-up	LTP/base1
+我书看完了。	我把书看完了。	insert 把 => M:* CONST [GPOINT=3.27;GLEVEL=3]	made-up
+父母确实孩子的第一任老师。	父母确实是孩子的第一任老师。	insert 是 => M:* COP	dev
+这会引起了什么样的影响？	这会引起什么样的影响？	delete 了 => U:* ASP	dev
+因为在冰箱里没什么东西，也能做菜。	即使在冰箱里没什么东西，也能做菜。	replace 因为 with 即使 => R:* LINK	dev
+我再学校。	我在学校。	replace 再 with 在 => R:* none	made-up
+他走了。	他走进来了。	insert 进来 => M:* COMP:direction	made-up
+我在家学习。	我要在家学习。	insert 要 => M:* MOD	made-up
+我喜欢吃苹果香蕉。	我喜欢吃苹果、香蕉。	insert 、 => M:ORTH:punc	made-up
+我去中国了。	我去过中国。	insert 过 => M:* ASP ; delete 了 => U:* ASP	made-up
+他边走抽烟。	他边走边抽烟。	insert 边 => M:* none	made-up
+我喜欢又大设备好的澡堂。	我喜欢又大设备又好的澡堂。	insert 又 => M:* LINK	dev
+他连一个字没写。	他连一个字都没写。	insert 都 => M:* LINK	made-up
+我是很高兴的。	我很高兴。	delete 是 => U:* COP ; delete 的 => U:* SFP	made-up
+我有很多的问题。	我有很多问题。	delete 的 => U:* STR	made-up
+我不听懂。	我听不懂。	replace 不听懂 with 听不懂 => R:* COMP:potential [GPOINT=3.48]	made-up
+我们在北京。	我们一起生活在北京。	insert 一起生活 => M:* none	made-up
+我的成绩已经发过了。	我的成绩已经发达了。	replace 发过 with 发达 => R:ORTH:shape	made-up
+世界上有名种名样的动物。	世界上有各种各样的动物。	replace 名种名样 with 各种各样 => R:ORTH:shape	dev	stanza
+我不喜欢这个。	我不喜欢。	delete 这个 => U:* CLF	made-up
+这是真的故事。	这是真实的故事。	replace 真 with 真实 => R:* none	made-up
+我原意去。	我愿意去。	replace 原意 with 愿意 => R:* MOD	made-up
+我们用来擦眼泪。	我们用纸来擦眼泪。	insert 纸 => M:* none	made-up
+也没有好的药。	也没有好药。	delete 的 => U:* STR	dev
+我喜欢他，他很好。	我喜欢她，她很好。	replace 他 with 她 => R:* PRON ; replace 他 with 她 => R:* PRON	made-up
+我们如果相遇就好了。	我们相识就好了。	delete 如果 => U:* LINK ; replace 相遇 with 相识 => R:* none	made-up
+我很喜欢，他也喜欢。	我喜欢，他也很喜欢。	delete 很 => U:* DEG ; insert 很 => M:* DEG	made-up
+他来了，明天。	他明天来了。	insert 明天 => M:* none ; delete ， => U:ORTH:punc ; delete 明天 => U:* none	made-up
+即使下雨也我去。	即使下雨，我也去。	insert ， => M:ORTH:punc ; move 也 => * LINK	made-up	LTP/base1
+他的生活方式和我们一燕。	他的生活方式和我们一样。	replace 一燕 with 一样 => R:ORTH:phon	dev
+如果下雨，我不去。	如果下雨，我就不去。	insert 就 => M:* LINK [GPOINT=2.17,2.66;GLEVEL=2]	made-up
+他比我高。	他比我还高。	insert 还 => M:* DEG	made-up
+外边在下雨呢。	外边还在下雨呢。	insert 还 => M:* ?	made-up
+他看书呢。	他在看书呢。	insert 在 => M:* ASP	made-up
+他是老师？	他是老师吗？	insert 吗 => M:* SFP [GPOINT=1.22,1.45;GLEVEL=1]	made-up
+我晚上要女朋友打电话。	我晚上要给女朋友打电话。	insert 给 => M:* PREP	dev	stanza
+他女朋友漂亮了！	他女朋友可漂亮了！	insert 可 => M:* ?	made-up
+我累很。	我累得很。	replace 很 with 得很 => R:* COMP:degree	made-up	LTP/base1
+我去过北京。	我去过一次北京。	insert 一 次 => M:* COMP:quantity	made-up
+先吃饭，看书。	先吃饭，再看书。	insert 再 => M:* LINK	made-up
+不管多忙，他来。	不管多忙，他都来。	insert 都 => M:* LINK	made-up
+我是昨天来。	我是昨天来的。	insert 的 => M:* SFP [GPOINT=2.60,4.42;GLEVEL=2]	made-up
+下课我去图书馆。	下课以后我去图书馆。	insert 以后 => M:* LOC	made-up
+我买了三十本书。	我买了三十多本书。	insert 多 => M:* NUM	made-up
+我也来中国以前常常听中国歌。	我在来中国以前常常听中国歌。	replace 也 with 在 => R:* PREP	dev	gsdsimp_charlm
+戒烟是很难做的。	戒烟是很难做到的。	replace 做 with 做到 => R:* none	dev
+吸烟对周围的人带来坏处。	吸烟会对周围的人带来坏处。	insert 会 => M:* MOD	dev	LTP/base1
+# Further made-up cases (several are negative cases: no complement, no doubling)
+我打算北京。	我打算去北京。	insert 去 => M:* none	made-up
+他昨天没有。	他昨天没有回来。	insert 回来 => M:* none	made-up
+我觉得年很长。	我觉得两年很长。	insert 两 => M:* NUM	made-up
+我觉得来中国很好。	我觉得第一次来中国很好。	insert 第一次 => M:* CLF	made-up
+我去过上海。	我去过两次上海。	insert 两次 => M:* COMP:quantity	made-up
+我等了他半小时。	我等了他半个多小时。	insert 个 => M:* COMP:quantity ; insert 多 => M:* NUM	made-up
+我比弟弟大。	我比弟弟大两岁。	insert 两岁 => M:* COMP:quantity	made-up
+我买了苹果、香蕉等等。	我买了苹果、香蕉等。	replace 等等 with 等 => R:* none	made-up	LTP/base1
+天去学校。	天天去学校。	replace 天 with 天天 => R:* REDUP	made-up
+同学们很快安静了。	同学们很快安静了下来。	insert 下来 => M:* COMP:direction	made-up
+外面冷极。	外面冷极了。	replace 极 with 极了 => R:* COMP:degree	made-up	LTP/base1
+我病了，明天上了课。	我病了，明天上不了课。	insert 不 => M:* COMP:potential	made-up	LTP/base1
+这些东西你可拿不。	这些东西你可拿不得。	replace 不 with 不得 => R:* COMP:potential	made-up
+他游泳游很快。	他游泳游得很快。	replace 很 with 得很 => R:* COMP:state	made-up	LTP/base1
+快下雨了。	快要下雨了。	replace 快 with 快要 => R:* TEMP	made-up	gsdsimp_electra-large
+今天不是星期天。	今天不是星期天吗？	insert 吗 => M:* SFP ; replace 。 with ？ => R:ORTH:punc	made-up
+我觉得好。	我觉得不好。	replace 好 with 不好 => R:* ?	made-up
+我买了书。	我买了一本书。	insert 一本 => M:* CLF	made-up
+他有孩子。	他有十多个孩子。	insert 十多个 => M:* CLF	made-up
+我喜他。	我很喜欢他。	insert 很 => M:* DEG ; replace 喜 with 喜欢 => R:* none	made-up
+号角打响了。	号角吹响了。	replace 打响 with 吹响 => R:* none	made-up
+他很累。应该他休息。	他很累，他应该休息。	replace 。 with ， => R:ORTH:punc ; move 他 => * PRON	made-up
+我喜欢KTV,KFC。	我喜欢KTV、KFC。	replace , with 、 => R:ORTH:punc	made-up
+我喜欢ＫＴＶ。	我喜欢KTV。	replace ＫＴＶ with KTV => R:ORTH:variant	made-up
+太不好了。	不太好了。	replace 太不好 with 不太好 => R:* none	made-up
+他是学生。	他是学生。	-	made-up
+他去北京。	他要去北京。 || 他想去北京。	insert 要 => M:* MOD || insert 想 => M:* MOD	made-up
+# Made-up cases for the syllabus layer and the edits: GPOINT gives the word's own point unless the sentence shows a
+# construction; frame partners where the pattern puts them; no respelling merge over a word in place; no join of two
+# function words; parts' levels; width variants both ways; repeated question marks
+我一个人回家了。	我一个人就回家了。	insert 就 => M:* ? [GPOINT=3.13,2.20,5.08,2.17;GLEVEL=2]	made-up
+他一看懂了。	他一看就懂了。	insert 就 => M:* LINK [GPOINT=2.17,2.69;GLEVEL=2]	made-up
+他不喜欢我，我不喜欢他。	他不喜欢我，我也不喜欢他。	insert 也 => M:* LINK [GPOINT=1.13;GLEVEL=1]	made-up
+我一个人没有。	我一个人也没有。	insert 也 => M:* LINK [GPOINT=1.13,3.41,4.65;GLEVEL=1]	made-up	LTP/base1
+他走。	他走了。	insert 了 => M:* ASP [GPOINT=1.21,1.22;GLEVEL=1]	made-up
+这个问题是很难。	这个问题是很难的。	insert 的 => M:* SFP [GPOINT=2.60,4.42]	made-up
+他生了孩子。	他生下孩子。	replace 生 with 生下 => R:* COMP:direction [VLEVEL_COR=2+1] ; delete 了 => U:* ASP	made-up
+这是拉圾。	这是垃圾。	replace 拉圾 with 垃圾 => R:ORTH:complex [VLEVEL_COR=4;CLEVEL=4]	made-up
+我或着他去。	我或者他去。	replace 或着 with 或者 => R:ORTH:phon	made-up
+他们都会来。	他们来。	delete 都 => U:* ? ; delete 会 => U:* MOD	made-up	LTP/base1
+他能来。	他不会来。	replace 能 with 不会 => R:* * [VLEVEL_ORIG=1;VLEVEL_COR=1+1]	made-up
+我喜欢KTV。	我喜欢ＫＴＶ。	replace KTV with ＫＴＶ => R:ORTH:variant [CLEVEL=na,na,na]	made-up
+他是老师？？	他是老师吗？？	insert 吗 => M:* SFP [GPOINT=1.22,1.45]	made-up
+我很累，我想睡觉。	我很累，并且想睡觉。	replace 我 with 并且 => R:* LINK [GPOINT=3.30,3.65]	made-up
+妈妈叫我早点回家。	妈妈让我早点回家。	replace 叫 with 让 => R:* CONST [GPOINT=3.57,5.42]	made-up
+这件衣服好看是好看，但是有点儿贵。	这件衣服好看是好看，就是有点儿贵。	replace 但是 with 就是 => R:* LINK [GPOINT=3.68]	made-up

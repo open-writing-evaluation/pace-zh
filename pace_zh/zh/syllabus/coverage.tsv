@@ -1,0 +1,573 @@
+point	level	section	title	code	how
+1.01	1	词类 > 名词	方位名词	LOC	word class
+1.02	1	词类 > 动词	能愿动词	MOD	word class
+1.03	1	词类 > 动词	能愿动词	MOD	word class
+1.04	1	词类 > 代词	疑问代词	PRON	word class
+1.05	1	词类 > 代词	人称代词	PRON	word class
+1.06	1	词类 > 代词	指示代词	PRON	word class
+1.07	1	词类 > 数词	一、二／两、三、四、五、六、七、八、九、零；十、百；半	NUM	word class
+1.08	1	词类 > 量词	名量词	CLF	word class
+1.09	1	词类 > 副词	程度副词	DEG	word class
+1.10	1	词类 > 副词	范围、协同副词	SCOPE	word class
+1.11	1	词类 > 副词	时间副词	TEMP	word class
+1.12	1	词类 > 副词	频率、重复副词	FREQ	word class
+1.13	1	词类 > 副词	关联副词	LINK	word class
+1.14	1	词类 > 副词	否定副词	NEG	word class
+1.15	1	词类 > 介词 > 引出时间、处所	从1	PREP	word class
+1.16	1	词类 > 介词 > 引出时间、处所	在	PREP	word class
+1.17	1	词类 > 介词 > 引出对象	跟1、和1	PREP	word class
+1.18	1	词类 > 介词 > 引出对象	比	DEG	word class
+1.19	1	词类 > 连词	连接词或短语	LINK	word class
+1.20	1	词类 > 助词	结构助词	STR	word class
+1.21	1	词类 > 助词	动态助词	ASP	word class
+1.22	1	词类 > 助词	语气助词	SFP	word class
+1.23	1	短语 > 结构类型	数量短语	CLF	pattern (a quantity phrase is coded by its classifier)
+1.24	1	句子成分 > 主语	名词、代词或名词性短语作主语		sentence part: an error in it is an edit of its words or of word order
+1.25	1	句子成分 > 谓语	动词或动词性短语、形容词或形容词性短语作谓语		sentence part: an error in it is an edit of its words or of word order
+1.26	1	句子成分 > 宾语	名词、代词或名词性短语作宾语		sentence part: an error in it is an edit of its words or of word order
+1.27	1	句子成分 > 定语	名词性词语、形容词性词语、数量短语作定语		sentence part: an error in it is an edit of its words or of word order
+1.28	1	句子成分 > 状语	副词、形容词作状语；表示时间、处所的词语作状语		sentence part: an error in it is an edit of its words or of word order
+1.29	1	句子的类型 > 句型 > 单句	主谓句1		sentence type
+1.30	1	句子的类型 > 句型 > 单句	主谓句2		sentence type
+1.31	1	句子的类型 > 句型 > 单句	非主谓句		sentence type
+1.32	1	句子的类型 > 句类	陈述句		sentence type
+1.33	1	句子的类型 > 句类	疑问句		sentence type
+1.34	1	句子的类型 > 句类	祈使句		sentence type
+1.35	1	句子的类型 > 句类	感叹句		sentence type
+1.36	1	句子的类型 > 特殊句型	“是”字句	COP	marker word
+1.37	1	句子的类型 > 特殊句型	“有”字句1	COP	marker word
+1.38	1	句子的类型 > 特殊句型	比较句1	DEG	marker word
+1.39	1	句子的类型 > 复句	并列复句	LINK	frame of linking words
+1.40	1	动作的态	变化态	ASP	aspect
+1.41	1	动作的态	完成态	ASP	aspect
+1.42	1	动作的态	进行态	ASP	aspect
+1.43	1	特殊表达法 > 数的表示法	钱数表示法		expression of amounts and time
+1.44	1	特殊表达法 > 时间表示法	时间表示法（1）年、月、日、星期表示法		expression of amounts and time
+1.45	1	提问的方法	用“吗”提问	by words	吗 SFP
+1.46	1	提问的方法	用“多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么”提问	by words	多 PRON, 多少 PRON, 几 PRON, 哪 PRON, 哪儿 PRON, 哪里 PRON, 哪些 PRON, 什么 PRON, 谁 PRON, 怎么 PRON
+1.47	1	提问的方法	用“还是”提问	by words	还是 LINK
+1.48	1	提问的方法	用正反疑问形式提问	by words	不 NEG, 没 NEG
+2.01	2	词类 > 动词	能愿动词	MOD	word class
+2.02	2	词类 > 动词	能愿动词	MOD	word class
+2.03	2	词类 > 动词	能愿动词	MOD	word class
+2.04	2	词类 > 动词	动词重叠	REDUP	pattern
+2.05	2	词类 > 代词	疑问代词	PRON	word class
+2.06	2	词类 > 代词	人称代词	PRON	word class
+2.07	2	词类 > 代词	指示代词	PRON	word class
+2.08	2	词类 > 形容词	形容词重叠	REDUP	pattern
+2.09	2	词类 > 数词	千、万、亿	NUM	word class
+2.10	2	词类 > 量词	名量词	CLF	word class
+2.11	2	词类 > 量词	动量词	CLF	word class
+2.12	2	词类 > 量词	时量词	CLF	word class
+2.13	2	词类 > 副词	程度副词	DEG	word class
+2.14	2	词类 > 副词	范围、协同副词	SCOPE	word class
+2.15	2	词类 > 副词	时间副词	TEMP	word class
+2.16	2	词类 > 副词	频率、重复副词	FREQ	word class
+2.17	2	词类 > 副词	关联副词	LINK	word class
+2.18	2	词类 > 副词	方式副词	MANNER	word class
+2.19	2	词类 > 副词	情态副词	MOD	word class
+2.20	2	词类 > 副词	语气副词	ATT	word class
+2.21	2	词类 > 介词 > 引出时间	当	PREP	word class
+2.22	2	词类 > 介词 > 引出方向、路径	往	PREP	word class
+2.23	2	词类 > 介词 > 引出方向、路径	向1	PREP	word class
+2.24	2	词类 > 介词 > 引出方向、路径	从²	PREP	word class
+2.25	2	词类 > 介词 > 引出对象	对	PREP	word class
+2.26	2	词类 > 介词 > 引出对象	给	PREP	word class
+2.27	2	词类 > 介词 > 引出对象	离	PREP	word class
+2.28	2	词类 > 介词 > 引出目的、原因	为1	PREP	word class
+2.29	2	词类 > 连词	连接词或短语	LINK	word class
+2.30	2	词类 > 连词	连接分句或句子	LINK	word class
+2.31	2	词类 > 助词	结构助词	STR	word class
+2.32	2	词类 > 助词	动态助词	ASP	word class
+2.33	2	词类 > 助词	动态助词	ASP	word class
+2.34	2	词类 > 助词	语气助词	SFP	word class
+2.35	2	词类 > 助词	其他助词	SFP	word class
+2.36	2	词类 > 叹词	喂		interjection or onomatopoeia: no code; the vocabulary level is reported
+2.37	2	短语 > 结构类型	基本结构类型		phrase type
+2.38	2	短语 > 结构类型	其他结构类型1		phrase type
+2.39	2	短语 > 功能类型	名词性短语		phrase type
+2.40	2	短语 > 功能类型	动词性短语		phrase type
+2.41	2	短语 > 功能类型	形容词性短语		phrase type
+2.42	2	短语 > 固定短语 > 其他	不一会儿		fixed phrase: no code or point; vocabulary level where the list has the phrase
+2.43	2	短语 > 固定短语 > 其他	什么的		fixed phrase: no code or point; vocabulary level where the list has the phrase
+2.44	2	短语 > 固定短语 > 其他	越来越		fixed phrase: no code or point; vocabulary level where the list has the phrase
+2.45	2	固定格式	还是……吧	by words	吧1 SFP
+2.46	2	固定格式	又……又……	LINK	frame of linking words
+2.47	2	固定格式	（在）……以前／以后／前／后	by words	以前 LOC, 以后 LOC, 前 LOC, 后 LOC, 在 PREP
+2.48	2	句子成分 > 谓语	名词、代词、数词或数量短语、名词性短语作谓语		sentence part: an error in it is an edit of its words or of word order
+2.49	2	句子成分 > 补语	结果补语1	COMP:result	pattern
+2.50	2	句子成分 > 补语	趋向补语1	COMP:direction	pattern
+2.51	2	句子成分 > 补语	状态补语1	COMP:state	pattern
+2.52	2	句子成分 > 补语	数量补语1	COMP:quantity	pattern
+2.53	2	句子成分 > 补语	数量补语2	COMP:quantity	pattern
+2.54	2	句子的类型 > 句型	主谓句3		sentence type
+2.55	2	句子的类型 > 特殊句型	“有”字句2	COP	marker word
+2.56	2	句子的类型 > 特殊句型	存现句1	by words	有 COP, 着 ASP
+2.57	2	句子的类型 > 特殊句型	连动句1		no marker word: word order
+2.58	2	句子的类型 > 特殊句型	比较句2	DEG	marker words
+2.59	2	句子的类型 > 特殊句型	比较句3	DEG	marker words
+2.60	2	句子的类型 > 特殊句型	“是……的”句1	COP	marker words
+2.61	2	句子的类型 > 特殊句型	双宾语句		no marker word: word order
+2.62	2	句子的类型 > 复句	承接复句	LINK	frame of linking words
+2.63	2	句子的类型 > 复句	递进复句	LINK	frame of linking words
+2.64	2	句子的类型 > 复句	选择复句	LINK	frame of linking words
+2.65	2	句子的类型 > 复句	转折复句	LINK	frame of linking words
+2.66	2	句子的类型 > 复句	假设复句	LINK	frame of linking words
+2.67	2	句子的类型 > 复句	条件复句：只要……，就……	LINK	frame of linking words
+2.68	2	句子的类型 > 复句	因果复句	LINK	frame of linking words
+2.69	2	句子的类型 > 复句	紧缩复句：一……就……	LINK	frame of linking words
+2.70	2	动作的态	持续态	ASP	aspect
+2.71	2	动作的态	经历态	ASP	aspect
+2.72	2	特殊表达法	序数表示法	NUM	word
+2.73	2	特殊表达法	概数表示法1	NUM	word
+2.74	2	强调的方法	用“就”表示强调	by words	就2 ATT
+2.75	2	提问的方法	用“好吗、可以吗、行吗、怎么样”提问	by words	吗 SFP
+2.76	2	提问的方法	用“什么时候、什么样、为什么、怎么样、怎样”提问	by words	什么时候 PRON, 什么样 PRON, 为什么 PRON, 怎么样 PRON, 怎样 PRON
+2.77	2	提问的方法	用“呢”构成的省略式疑问句“代词／名词+呢？”提问	by words	呢 SFP
+2.78	2	提问的方法	用“是不是”提问		question by intonation
+2.79	2	提问的方法	用“吧”提问	by words	吧2 SFP
+2.80	2	口语格式	该……了	by words	该 MOD
+2.81	2	口语格式	要／快要／就要……了	by words	快要 TEMP, 就要 TEMP, 了 ASP after 要/快要/就要
+3.01	3	语素 > 前缀	第-、老-、小-		word formation (inside a word)
+3.02	3	语素 > 后缀	-儿、-家、-们、-头、-子		word formation (inside a word)
+3.03	3	词类 > 动词	能愿动词	MOD	word class
+3.04	3	词类 > 动词	能愿动词	MOD	word class
+3.05	3	词类 > 动词	动宾式离合词		separable verb: coded by the words put inside it
+3.06	3	词类 > 动词	动补式离合词		separable verb: coded by the words put inside it
+3.07	3	词类 > 代词	疑问代词的非疑问用法	PRON	word class (use of question words)
+3.08	3	词类 > 代词	指示代词	PRON	word class
+3.09	3	词类 > 量词	名量词	CLF	word class
+3.10	3	词类 > 量词	动量词	CLF	word class
+3.11	3	词类 > 量词	量词重叠	REDUP	pattern
+3.12	3	词类 > 副词	程度副词	DEG	word class
+3.13	3	词类 > 副词	范围、协同副词	SCOPE	word class
+3.14	3	词类 > 副词	时间副词	TEMP	word class
+3.15	3	词类 > 副词	频率、重复副词	FREQ	word class
+3.16	3	词类 > 副词	关联副词	LINK	word class
+3.17	3	词类 > 副词	方式副词	MANNER	word class
+3.18	3	词类 > 副词	情态副词	MOD	word class
+3.19	3	词类 > 副词	语气副词	ATT	word class
+3.20	3	词类 > 介词 > 引出时间、处所	由1	PREP	word class
+3.21	3	词类 > 介词 > 引出时间、处所	自从	PREP	word class
+3.22	3	词类 > 介词 > 引出方向、路径	朝	PREP	word class
+3.23	3	词类 > 介词 > 引出对象	为²	PREP	word class
+3.24	3	词类 > 介词 > 引出对象	向²	PREP	word class
+3.25	3	词类 > 介词 > 引出目的、原因	由于1、因为	PREP	word class
+3.26	3	词类 > 介词 > 引出目的、原因	为了	PREP	word class
+3.27	3	词类 > 介词 > 引出施事、受事	把、被、叫、让	CONST	word class
+3.28	3	词类 > 介词 > 表示排除	除了	PREP	word class
+3.29	3	词类 > 介词 > 引出凭借、依据	按、按照	PREP	word class
+3.30	3	词类 > 连词	连接分句或句子	LINK	word class
+3.31	3	词类 > 拟声词	哈哈		interjection or onomatopoeia: no code; the vocabulary level is reported
+3.32	3	短语 > 结构类型	其他结构类型2		phrase type
+3.33	3	短语 > 结构类型	数量重叠	REDUP	pattern
+3.34	3	短语 > 固定短语 > 四字格	不A不B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+3.35	3	短语 > 固定短语 > 其他	看起来		fixed phrase: no code or point; vocabulary level where the list has the phrase
+3.36	3	短语 > 固定短语 > 其他	看上去		fixed phrase: no code or point; vocabulary level where the list has the phrase
+3.37	3	短语 > 固定短语 > 其他	有的是		fixed phrase: no code or point; vocabulary level where the list has the phrase
+3.38	3	固定格式	除了……（以外），……还／也／都……	LINK	frame of linking words
+3.39	3	固定格式	从……起	by words	从1 PREP
+3.40	3	固定格式	对……来说	by words	对 PREP
+3.41	3	固定格式	一……也／都＋不／没……	by words	也 LINK
+3.42	3	固定格式	越……越……	LINK	frame of linking words
+3.43	3	句子成分 > 主语	动词或动词性短语、形容词或形容词性短语作主语		sentence part: an error in it is an edit of its words or of word order
+3.44	3	句子成分 > 宾语	动词或动词性短语、形容词或形容词性短语和主谓短语作宾语		sentence part: an error in it is an edit of its words or of word order
+3.45	3	句子成分 > 定语	动词或动词性短语、主谓短语作定语		sentence part: an error in it is an edit of its words or of word order
+3.46	3	句子成分 > 补语	结果补语2	COMP:result	pattern
+3.47	3	句子成分 > 补语	趋向补语2	COMP:direction	pattern
+3.48	3	句子成分 > 补语	可能补语1	COMP:potential	pattern
+3.49	3	句子成分 > 补语	程度补语1	COMP:degree	pattern
+3.50	3	句子成分 > 补语	数量补语3（动词+动量补语）	COMP:quantity	pattern
+3.51	3	句子成分 > 补语	数量补语4（动词+时量补语）	COMP:quantity	pattern
+3.52	3	句子成分 > 补语	数量补语5（动词+时量补语）	COMP:quantity	pattern
+3.53	3	句子的类型 > 句型	主谓句4		sentence type
+3.54	3	句子的类型 > 特殊句型	“把”字句1	CONST	marker word
+3.55	3	句子的类型 > 特殊句型	被动句1	CONST	marker words
+3.56	3	句子的类型 > 特殊句型	连动句2		no marker word: word order
+3.57	3	句子的类型 > 特殊句型	兼语句1	CONST	marker words
+3.58	3	句子的类型 > 特殊句型	比较句4	DEG	marker word
+3.59	3	句子的类型 > 特殊句型	重动词	COMP:state	pattern (repeated verb)
+3.60	3	句子的类型 > 复句 > 并列复句	（也）……，也……	LINK	frame of linking words
+3.61	3	句子的类型 > 复句 > 并列复句	一会儿……，一会儿……	LINK	frame of linking words
+3.62	3	句子的类型 > 复句 > 并列复句	一方面……，另一方面……	LINK	frame of linking words
+3.63	3	句子的类型 > 复句 > 并列复句	又……，又……	LINK	frame of linking words
+3.64	3	句子的类型 > 复句 > 承接复句	首先……，然后……	LINK	frame of linking words
+3.65	3	句子的类型 > 复句 > 递进复句	……，并且……	LINK	linking word
+3.66	3	句子的类型 > 复句 > 递进复句	不仅／不光……，还／而且……	LINK	frame of linking words
+3.67	3	句子的类型 > 复句 > 选择复句	不是……，就是……	LINK	frame of linking words
+3.68	3	句子的类型 > 复句 > 转折复句	……X是X，就是／不过……	LINK	linking word
+3.69	3	句子的类型 > 复句 > 假设复句	要是……，就……	LINK	frame of linking words
+3.70	3	句子的类型 > 复句 > 条件复句	只有……，才……	LINK	frame of linking words
+3.71	3	句子的类型 > 复句 > 因果复句	（由于）……，所以／因此……	LINK	frame of linking words
+3.72	3	句子的类型 > 复句 > 目的复句	为了……，……	by words	为了 PREP
+3.73	3	句子的类型 > 复句 > 紧缩复句	……了……（就）……	LINK	frame of linking words
+3.74	3	特殊表达法	概数表示法2（1）用“大概、大约、几”表示概数	by words	左右 NUM, 前后 NUM, 几 PRON, 大概 MOD
+3.75	3	强调的方法	用“一点儿也不……”表示强调	by words	也 LINK
+3.76	3	强调的方法	用反问句表示强调	by words	难道 ATT, 吗 SFP after 不是/难道
+3.77	3	强调的方法	用“是”强调	COP	marker word
+3.78	3	提问的方法	用疑问语调表示疑问		question by intonation
+3.79	3	口语格式	都……了	by words	都2 ATT
+3.80	3	口语格式	X就X（点儿）吧		colloquial format
+3.81	3	口语格式	X什么（啊）		colloquial format
+4.01	4	词类 > 动词	能愿动词	MOD	word class
+4.02	4	词类 > 代词	人称代词	PRON	word class
+4.03	4	词类 > 量词	名量词	CLF	word class
+4.04	4	词类 > 量词	借用量词（1）名量词	CLF	word class
+4.05	4	词类 > 副词	程度副词	DEG	word class
+4.06	4	词类 > 副词	范围、协同副词	SCOPE	word class
+4.07	4	词类 > 副词	时间副词	TEMP	word class
+4.08	4	词类 > 副词	频率、重复副词	FREQ	word class
+4.09	4	词类 > 副词	关联副词	LINK	word class
+4.10	4	词类 > 副词	否定副词	NEG	word class
+4.11	4	词类 > 副词	情态副词	MOD	word class
+4.12	4	词类 > 副词	语气副词	ATT	word class
+4.13	4	词类 > 介词 > 引出时间、处所	自	PREP	word class
+4.14	4	词类 > 介词 > 引出对象	对于	PREP	word class
+4.15	4	词类 > 介词 > 引出对象	关于	PREP	word class
+4.16	4	词类 > 介词 > 引出对象	替	PREP	word class
+4.17	4	词类 > 介词 > 引出凭借、依据	根据	PREP	word class
+4.18	4	词类 > 介词 > 引出凭借、依据	作为	PREP	word class
+4.19	4	词类 > 连词	连接词或词组	LINK	word class
+4.20	4	词类 > 连词	连接分句或句子	LINK	word class
+4.21	4	词类 > 助词	其他助词	SFP	word class
+4.22	4	词类 > 叹词	啊²		interjection or onomatopoeia: no code; the vocabulary level is reported
+4.23	4	短语 > 固定短语 > 四字格	大A大B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.24	4	短语 > 固定短语 > 四字格	一A一B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.25	4	短语 > 固定短语 > 其他	看来		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.26	4	短语 > 固定短语 > 其他	来得及／来不及		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.27	4	短语 > 固定短语 > 其他	说不定		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.28	4	短语 > 固定短语 > 其他	一般来说		fixed phrase: no code or point; vocabulary level where the list has the phrase
+4.29	4	固定格式	一+量词+比+一+量词	DEG	marker word
+4.30	4	固定格式	（自）……以来	by words	自 PREP, 以来 LOC
+4.31	4	固定格式	由……组成	by words	由1 PREP
+4.32	4	固定格式	在……方面	by words	在 PREP
+4.33	4	固定格式	在……上／下／中	by words	在 PREP, 上 LOC, 下 LOC, 中 LOC
+4.34	4	句子成分 > 主语	主谓短语作主语		sentence part: an error in it is an edit of its words or of word order
+4.35	4	句子成分 > 主语	受事主语		sentence part: an error in it is an edit of its words or of word order
+4.36	4	句子成分 > 定语	多项定语		sentence part: an error in it is an edit of its words or of word order
+4.37	4	句子成分 > 补语	趋向补语3	COMP:direction	pattern
+4.38	4	句子的类型 > 特殊句型	“把”字句2	CONST	marker word
+4.39	4	句子的类型 > 特殊句型	被动句2	CONST	marker word
+4.40	4	句子的类型 > 特殊句型	存现句2	by words	 COMP:direction,  COMP:result
+4.41	4	句子的类型 > 特殊句型	兼语句2		no marker word: word order
+4.42	4	句子的类型 > 特殊句型	“是……的”句2	COP	marker words
+4.43	4	句子的类型 > 复句 > 并列复句	不是……，而是……	LINK	frame of linking words
+4.44	4	句子的类型 > 复句 > 并列复句	既……，又／也……	LINK	frame of linking words
+4.45	4	句子的类型 > 复句 > 承接复句	首先……，其次……	LINK	frame of linking words
+4.46	4	句子的类型 > 复句 > 承接复句	……，于是……	LINK	linking word
+4.47	4	句子的类型 > 复句 > 递进复句	……，甚至……	LINK	linking word
+4.48	4	句子的类型 > 复句 > 选择复句	或者……，或者……	LINK	frame of linking words
+4.49	4	句子的类型 > 复句 > 转折复句	……，然而……	LINK	linking word
+4.50	4	句子的类型 > 复句 > 假设复句	……，否则……	LINK	linking word
+4.51	4	句子的类型 > 复句 > 假设复句	假如……，（就）……	LINK	frame of linking words
+4.52	4	句子的类型 > 复句 > 假设复句	万一……，（就）……	LINK	frame of linking words
+4.53	4	句子的类型 > 复句 > 条件复句	不管……，都／也……	LINK	frame of linking words
+4.54	4	句子的类型 > 复句 > 条件复句	无论……，都／也……	LINK	frame of linking words
+4.55	4	句子的类型 > 复句 > 因果复句	既然……，就……	LINK	frame of linking words
+4.56	4	句子的类型 > 复句 > 因果复句	……，可见……	LINK	linking word
+4.57	4	句子的类型 > 复句 > 让步复句	哪怕……，也／还……	LINK	frame of linking words
+4.58	4	句子的类型 > 复句 > 目的复句	……，好……	LINK	linking word
+4.59	4	句子的类型 > 复句 > 紧缩复句	无标记		no linking word, or several clauses
+4.60	4	句子的类型 > 复句 > 紧缩复句	不……也……	LINK	frame of linking words
+4.61	4	特殊表达法 > 数的表示法	概数表示法3	NUM	word
+4.62	4	特殊表达法 > 数的表示法	小数、分数、百分数、倍数的表示法		expression of amounts and time
+4.63	4	强调的方法	用反问句表示强调	by words	谁 PRON
+4.64	4	强调的方法	用双重否定表示强调	by words	不 NEG, 没 NEG
+4.65	4	强调的方法	用“一＋量词（＋名词）＋也（都）／也没（不）……”表示强调	by words	也 LINK
+4.66	4	强调的方法	用“连……也／都……”表示强调	LINK	frame of linking words
+4.67	4	口语格式	不X白不X		colloquial format
+4.68	4	口语格式	动词＋一X是一X		colloquial format
+4.69	4	口语格式	（没）有什么（好）X的		colloquial format
+4.70	4	口语格式	X是X，Y是Y		colloquial format
+4.71	4	口语格式	X也得X，不X也得X		colloquial format
+4.72	4	口语格式	X就是了		colloquial format
+4.73	4	口语格式	还X呢		colloquial format
+4.74	4	口语格式	你X你的吧		colloquial format
+4.75	4	口语格式	让／叫你X你就X		colloquial format
+4.76	4	口语格式	说什么／怎么（着）也得X		colloquial format
+5.01	5	词类 > 代词	指示代词	PRON	word class
+5.02	5	词类 > 量词	名量词	CLF	word class
+5.03	5	词类 > 副词	程度副词	DEG	word class
+5.04	5	词类 > 副词	范围副词	SCOPE	word class
+5.05	5	词类 > 副词	时间副词	TEMP	word class
+5.06	5	词类 > 副词	频率、重复副词	FREQ	word class
+5.07	5	词类 > 副词	方式副词	MANNER	word class
+5.08	5	词类 > 副词	语气副词	ATT	word class
+5.09	5	词类 > 介词 > 引出时间、处所	随着	PREP	word class
+5.10	5	词类 > 介词 > 引出施事、受事	将	CONST	word class
+5.11	5	词类 > 介词 > 引出施事、受事	由2	CONST	word class
+5.12	5	词类 > 介词 > 引出凭借、依据	凭	PREP	word class
+5.13	5	词类 > 介词 > 引出凭借、依据	依据	PREP	word class
+5.14	5	词类 > 介词 > 引出凭借、依据	依照	PREP	word class
+5.15	5	词类 > 连词	连接分句或句子	LINK	word class
+5.16	5	词类 > I 助词	其他助词	SFP	word class
+5.17	5	短语 > 固定短语 > 四字格	A来A去		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.18	5	短语 > 固定短语 > 四字格	A着A着		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.19	5	短语 > 固定短语 > 四字格	没A没B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.20	5	短语 > 固定短语 > 四字格	说A就A		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.21	5	短语 > 固定短语 > 四字格	有A有B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.22	5	短语 > 固定短语 > 其他	不得了		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.23	5	短语 > 固定短语 > 其他	不敢当		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.24	5	短语 > 固定短语 > 其他	得了		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.25	5	短语 > 固定短语 > 其他	用不着		fixed phrase: no code or point; vocabulary level where the list has the phrase
+5.26	5	固定格式	从……来看	by words	从1 PREP
+5.27	5	固定格式	到……为止	by words	到 PREP
+5.28	5	固定格式	够……的		fixed format without a listed word
+5.29	5	固定格式	拿……来说	by words	拿 PREP
+5.30	5	固定格式	A的A，B的B		fixed format without a listed word
+5.31	5	固定格式	在……看来	by words	在 PREP
+5.32	5	句子成分 > 宾语	宾语的语义类型1		sentence part: an error in it is an edit of its words or of word order
+5.33	5	句子成分 > 状语	多项状语		sentence part: an error in it is an edit of its words or of word order
+5.34	5	句子成分 > 补语	趋向补语4	COMP:direction	pattern
+5.35	5	句子成分 > 补语	可能补语2	COMP:potential	pattern
+5.36	5	句子成分 > 补语	程度补语2	COMP:degree	pattern
+5.37	5	句子成分 > 补语	状态补语2	COMP:state	pattern
+5.38	5	句子的类型 > 特殊句型	“有”字句3	COP	marker word
+5.39	5	句子的类型 > 特殊句型	“把”字句3	CONST	marker word
+5.40	5	句子的类型 > 特殊句型	被动句3		no marker word: word order
+5.41	5	句子的类型 > 特殊句型	连动句3		no marker word: word order
+5.42	5	句子的类型 > 特殊句型	兼语句3	CONST	marker words
+5.43	5	句子的类型 > 特殊句型	比较句5	DEG	marker word
+5.44	5	句子的类型 > 复句 > 选择复句	或是……，或是……	LINK	frame of linking words
+5.45	5	句子的类型 > 复句 > 转折复句	尽管……，但是／可是……	LINK	frame of linking words
+5.46	5	句子的类型 > 复句 > 假设复句	一旦……，就……	LINK	frame of linking words
+5.47	5	句子的类型 > 复句 > 假设复句	要是……，（就）……，否则……	LINK	frame of linking words
+5.48	5	句子的类型 > 复句 > 条件复句	除非……，才……	LINK	frame of linking words
+5.49	5	句子的类型 > 复句 > 条件复句	除非……，否则／不然……	LINK	frame of linking words
+5.50	5	句子的类型 > 复句 > 因果复句	……，因而……	LINK	linking word
+5.51	5	句子的类型 > 复句 > 让步复句	即使……，也……	LINK	frame of linking words
+5.52	5	句子的类型 > 复句 > 目的复句	……，为的是……	LINK	linking word
+5.53	5	句子的类型 > 复句 > 目的复句	……，以便……	LINK	linking word
+5.54	5	句子的类型 > 复句 > 紧缩复句	没有……就没有……	LINK	frame of linking words
+5.55	5	句子的类型 > 复句 > 紧缩复句	再……也……	LINK	frame of linking words
+5.56	5	句子的类型 > 复句 > 多重复句	二重复句1		no linking word, or several clauses
+5.57	5	强调的方法	用“再也不／没”表示强调	by words	不 NEG, 没 NEG
+5.58	5	强调的方法	用副词“可”表示强调	by words	可2 ATT
+5.59	5	强调的方法	用“怎么都／也+不／没”表示强调	by words	怎么 PRON
+5.60	5	口语格式	X也不是，Y也不是		colloquial format
+5.61	5	口语格式	X也X不得，Y也Y不得		colloquial format
+5.62	5	口语格式	X是它，Y也是它		colloquial format
+5.63	5	口语格式	X着也是X着		colloquial format
+5.64	5	口语格式	X归X，Y归Y		colloquial format
+5.65	5	口语格式	不管怎样说		colloquial format
+5.66	5	口语格式	看你X的／瞧他X的		colloquial format
+5.67	5	口语格式	真有你／他／她的		colloquial format
+5.68	5	口语格式	X什么X		colloquial format
+5.69	5	口语格式	什么X不X（的）		colloquial format
+5.70	5	句群	用代词复指		beyond the sentence
+5.71	5	句群	带省略成分		beyond the sentence
+6.01	6	语素 > 类前缀	超-、多-、反-、无-、亚-、准-		word formation (inside a word)
+6.02	6	语素 > 类后缀	-化、-式、-型、-性		word formation (inside a word)
+6.03	6	词类 > 代词	指示代词	PRON	word class
+6.04	6	词类 > 量词	名量词	CLF	word class
+6.05	6	词类 > 量词	动量词	CLF	word class
+6.06	6	词类 > 副词	程度副词	DEG	word class
+6.07	6	词类 > 副词	范围、协同副词	SCOPE	word class
+6.08	6	词类 > 副词	时间副词	TEMP	word class
+6.09	6	词类 > 副词	关联副词	LINK	word class
+6.10	6	词类 > 副词	方式副词	MANNER	word class
+6.11	6	词类 > 副词	情态副词	MOD	word class
+6.12	6	词类 > 副词	语气副词	ATT	word class
+6.13	6	词类 > 介词 > 引出时间、处所	于	PREP	word class
+6.14	6	词类 > 介词 > 引出方向、路径	沿（着）	PREP	word class
+6.15	6	词类 > 介词 > 引出对象	同1、与1	PREP	word class
+6.16	6	词类 > 介词 > 引出对象	至于	PREP	word class
+6.17	6	词类 > 介词 > 引出目的、原因	因	PREP	word class
+6.18	6	词类 > 介词 > 表示排除	除	PREP	word class
+6.19	6	词类 > 介词 > 引出凭借、依据	据	PREP	word class
+6.20	6	词类 > 连词	连接词或词组	LINK	word class
+6.21	6	词类 > 连词	连接分句或句子	LINK	word class
+6.22	6	词类 > 助词	结构助词	STR	word class
+6.23	6	词类 > 助词	语气助词	SFP	word class
+6.24	6	短语 > 结构类型	数词+形容词+量词		phrase type
+6.25	6	短语 > 固定短语 > 四字格	或A或B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.26	6	短语 > 固定短语 > 四字格	无A无B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.27	6	短语 > 固定短语 > 四字格	A这A那		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.28	6	短语 > 固定短语 > 四字格	左A右B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.29	6	短语 > 固定短语 > 其他	不怎么		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.30	6	短语 > 固定短语 > 其他	不怎么样		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.31	6	短语 > 固定短语 > 其他	好（不）容易		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.32	6	短语 > 固定短语 > 其他	那倒（也）是		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.33	6	短语 > 固定短语 > 其他	就是说／这就是说		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.34	6	短语 > 固定短语 > 其他	算了		fixed phrase: no code or point; vocabulary level where the list has the phrase
+6.35	6	固定格式	A一＋量词，B一+量词		fixed format without a listed word
+6.36	6	固定格式	东一A，西一A		fixed format without a listed word
+6.37	6	固定格式	为了……而……	by words	为了 PREP, 而1 LINK
+6.38	6	句子成分 > 宾语	宾语的语义类型2		sentence part: an error in it is an edit of its words or of word order
+6.39	6	句子成分 > 补语	趋向补语5	COMP:direction	pattern
+6.40	6	句子的类型 > 特殊句型	“把”字句4	CONST	marker word
+6.41	6	句子的类型 > 特殊句型	被动句4	CONST	marker words
+6.42	6	句子的类型 > 复句 > 并列复句	时而……，时而……	LINK	frame of linking words
+6.43	6	句子的类型 > 复句 > 并列复句	一时……一时……	LINK	frame of linking words
+6.44	6	句子的类型 > 复句 > 承接复句	……便……	LINK	linking word
+6.45	6	句子的类型 > 复句 > 递进复句	不但不／不但没有……，反而……	LINK	frame of linking words
+6.46	6	句子的类型 > 复句 > 递进复句	不是……，还／还是……	LINK	frame of linking words
+6.47	6	句子的类型 > 复句 > 递进复句	连……也／都……，……更……	LINK	frame of linking words
+6.48	6	句子的类型 > 复句 > 选择复句	要么……，要么……	LINK	frame of linking words
+6.49	6	句子的类型 > 复句 > 转折复句	虽……，但／可／却／也……	LINK	frame of linking words
+6.50	6	句子的类型 > 复句 > 假设复句	……，要不然／不然……	LINK	linking word
+6.51	6	句子的类型 > 复句 > 条件复句	凡是……，都……	LINK	frame of linking words
+6.52	6	句子的类型 > 复句 > 让步复句	就算／就是……也……	LINK	frame of linking words
+6.53	6	句子的类型 > 复句 > 紧缩复句	不……不……	by words	不 NEG
+6.54	6	句子的类型 > 复句 > 多重复句	二重复句2		no linking word, or several clauses
+6.55	6	强调的方法	用“非……不可”表示强调		emphasis without a listed word
+6.56	6	口语格式	X到Y头上来了		colloquial format
+6.57	6	口语格式	X就X吧		colloquial format
+6.58	6	口语格式	X是X		colloquial format
+6.59	6	口语格式	不X不……，一X……		colloquial format
+6.60	6	口语格式	好你个X		colloquial format
+6.61	6	口语格式	动词+什么（就）是什么		colloquial format
+6.62	6	口语格式	早（也）不X，晚（也）不X		colloquial format
+6.63	6	口语格式	看／瞧把+宾语（施事）+X得		colloquial format
+6.64	6	口语格式	放着X不Y		colloquial format
+6.65	6	口语格式	X来X去，都是／就是……		colloquial format
+6.66	6	口语格式	X了就X了，（没）有……		colloquial format
+6.67	6	口语格式	这／那也不X，那／这也不Y		colloquial format
+7-9.001	7-9	词类 > 动词	能愿动词	MOD	word class
+7-9.002	7-9	词类 > 代词	疑问代词	PRON	word class
+7-9.003	7-9	词类 > 代词	指示代词	PRON	word class
+7-9.004	7-9	词类 > 量词	名量词（1）栋、粒、枚、则、盏	CLF	word class
+7-9.005	7-9	词类 > 副词 > 程度副词	极为	DEG	word class
+7-9.006	7-9	词类 > 副词 > 程度副词	尽	DEG	word class
+7-9.007	7-9	词类 > 副词 > 程度副词	蛮	DEG	word class
+7-9.008	7-9	词类 > 副词 > 程度副词	颇	DEG	word class
+7-9.009	7-9	词类 > 副词 > 程度副词	稍稍	DEG	word class
+7-9.010	7-9	词类 > 副词 > 程度副词	尤为	DEG	word class
+7-9.011	7-9	词类 > 副词 > 程度副词	越发	DEG	word class
+7-9.012	7-9	词类 > 副词 > 范围、协同副词	凡	SCOPE	word class
+7-9.013	7-9	词类 > 副词 > 范围、协同副词	皆	SCOPE	word class
+7-9.014	7-9	词类 > 副词 > 范围、协同副词	统统	SCOPE	word class
+7-9.015	7-9	词类 > 副词 > 范围、协同副词	唯独	SCOPE	word class
+7-9.016	7-9	词类 > 副词 > F 时间副词	即	TEMP	word class
+7-9.017	7-9	词类 > 副词 > F 时间副词	历来	TEMP	word class
+7-9.018	7-9	词类 > 副词 > F 时间副词	尚	TEMP	word class
+7-9.019	7-9	词类 > 副词 > F 时间副词	向来	TEMP	word class
+7-9.020	7-9	词类 > 副词 > 频率、重复副词	频频	FREQ	word class
+7-9.021	7-9	词类 > 副词 > 频率、重复副词	再度	FREQ	word class
+7-9.022	7-9	词类 > 副词 > 关联副词	亦	LINK	word class
+7-9.023	7-9	词类 > 副词 > 否定副词	未	NEG	word class
+7-9.024	7-9	词类 > 副词 > 否定副词	勿	NEG	word class
+7-9.025	7-9	词类 > 副词 > 方式副词	不由得	MANNER	word class
+7-9.026	7-9	词类 > 副词 > 方式副词	顺便	MANNER	word class
+7-9.027	7-9	词类 > 副词 > 方式副词	一连	MANNER	word class
+7-9.028	7-9	词类 > 副词 > 情态副词	按说	MOD	word class
+7-9.029	7-9	词类 > 副词 > 语气副词	必定	ATT	word class
+7-9.030	7-9	词类 > 副词 > 语气副词	不妨	ATT	word class
+7-9.031	7-9	词类 > 副词 > 语气副词	何必	ATT	word class
+7-9.032	7-9	词类 > 副词 > 语气副词	莫非	ATT	word class
+7-9.033	7-9	词类 > 副词 > 语气副词	白白	ATT	word class
+7-9.034	7-9	词类 > 副词 > 语气副词	反倒	ATT	word class
+7-9.035	7-9	词类 > 副词 > 语气副词	分明	ATT	word class
+7-9.036	7-9	词类 > 副词 > 语气副词	怪不得	ATT	word class
+7-9.037	7-9	词类 > 副词 > 语气副词	好在	ATT	word class
+7-9.038	7-9	词类 > 副词 > 语气副词	乃	ATT	word class
+7-9.039	7-9	词类 > 副词 > 语气副词	难怪	ATT	word class
+7-9.040	7-9	词类 > 副词 > 语气副词	偏偏	ATT	word class
+7-9.041	7-9	词类 > 副词 > 语气副词	索性	ATT	word class
+7-9.042	7-9	词类 > 副词 > 语气副词	万万	ATT	word class
+7-9.043	7-9	词类 > 副词 > 语气副词	未免	ATT	word class
+7-9.044	7-9	词类 > 副词 > 语气副词	无非	ATT	word class
+7-9.045	7-9	词类 > 副词 > 语气副词	幸好	ATT	word class
+7-9.046	7-9	词类 > 副词 > 语气副词	幸亏	ATT	word class
+7-9.047	7-9	词类 > 副词 > 语气副词	终究	ATT	word class
+7-9.048	7-9	词类 > 介词 > 引出方向、路径	顺着	PREP	word class
+7-9.049	7-9	词类 > 介词 > 引出对象	当着	PREP	word class
+7-9.050	7-9	词类 > 介词 > 引出对象	就5	PREP	word class
+7-9.051	7-9	词类 > 介词 > 引出凭借、依据	趁	PREP	word class
+7-9.052	7-9	词类 > 介词 > 引出凭借、依据	基于	PREP	word class
+7-9.053	7-9	词类 > 介词 > 引出凭借、依据	依	PREP	word class
+7-9.054	7-9	词类 > 连词	连接词或词组	LINK	word class
+7-9.055	7-9	词类 > 连词	连接分句或句子	LINK	word class
+7-9.056	7-9	词类 > 助词 > 结构助词	之	STR	word class
+7-9.057	7-9	词类 > 助词 > 语气助词	而已	SFP	word class
+7-9.058	7-9	词类 > 助词 > 语气助词	矣	SFP	word class
+7-9.059	7-9	短语 > 结构类型	数词+量词+抽象事物		phrase type
+7-9.060	7-9	短语 > 固定短语 > 四字格	爱A不A		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.061	7-9	短语 > 固定短语 > 四字格	半A半B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.062	7-9	短语 > 固定短语 > 四字格	东A西B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.063	7-9	短语 > 固定短语 > 四字格	非A非B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.064	7-9	短语 > 固定短语 > 四字格	忽A忽B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.065	7-9	短语 > 固定短语 > 四字格	连A带B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.066	7-9	短语 > 固定短语 > 四字格	时A时B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.067	7-9	短语 > 固定短语 > 四字格	自A自B		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.068	7-9	短语 > 固定短语 > 其他	巴不得		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.069	7-9	短语 > 固定短语 > 其他	别提了		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.070	7-9	短语 > 固定短语 > 其他	除此之外		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.071	7-9	短语 > 固定短语 > 其他	归根到底		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.072	7-9	短语 > 固定短语 > 其他	可不是		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.073	7-9	短语 > 固定短语 > 其他	没说的		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.074	7-9	短语 > 固定短语 > 其他	无论如何		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.075	7-9	短语 > 固定短语 > 其他	由此可见		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.076	7-9	短语 > 固定短语 > 其他	与此同时		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.077	7-9	短语 > 固定短语 > 其他	这样一来		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.078	7-9	短语 > 固定短语 > 其他	综上所述		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.079	7-9	短语 > 固定短语 > 其他	总的来说／总而言之		fixed phrase: no code or point; vocabulary level where the list has the phrase
+7-9.080	7-9	固定格式	不知……好		fixed format without a listed word
+7-9.081	7-9	固定格式	所谓……就是……		fixed format without a listed word
+7-9.082	7-9	固定格式	无非／不过／只不过／只是……而已／罢了	by words	无非 ATT, 而已 SFP, 罢了 SFP
+7-9.083	7-9	固定格式	以……为……	by words	以 PREP
+7-9.084	7-9	固定格式	因……而……	by words	因 PREP, 而1 LINK
+7-9.085	7-9	句子成分 > 宾语	宾语的语义类型3		sentence part: an error in it is an edit of its words or of word order
+7-9.086	7-9	句子成分 > 补语	程度补语3	COMP:degree	pattern
+7-9.087	7-9	句子成分 > 补语	状态补语3	COMP:state	pattern
+7-9.088	7-9	句子的类型 > 特殊句式	“把”字句5	CONST	marker word
+7-9.089	7-9	句子的类型 > 特殊句式	被动句5	CONST	marker word
+7-9.090	7-9	句子的类型 > 特殊句式	比较句6	DEG	marker words
+7-9.091	7-9	句子的类型 > 复句 > 并列复句	一面……，一面……	LINK	frame of linking words
+7-9.092	7-9	句子的类型 > 复句 > 承接复句	……，此后……	LINK	linking word
+7-9.093	7-9	句子的类型 > 复句 > 承接复句	起初……，……才……	LINK	frame of linking words
+7-9.094	7-9	句子的类型 > 复句 > 递进复句	别说……，连……也／都……；连……也／都……，别说……；别说……，即使……	LINK	frame of linking words
+7-9.095	7-9	句子的类型 > 复句 > 递进复句	……，何况……	LINK	linking word
+7-9.096	7-9	句子的类型 > 复句 > 递进复句	……，进而……	LINK	linking word
+7-9.097	7-9	句子的类型 > 复句 > 递进复句	……，况且……	LINK	linking word
+7-9.098	7-9	句子的类型 > 复句 > 递进复句	连……，更不用说……	LINK	frame of linking words
+7-9.099	7-9	句子的类型 > 复句 > 递进复句	……，乃至……	LINK	linking word
+7-9.100	7-9	句子的类型 > 复句 > 递进复句	……，且……	LINK	linking word
+7-9.101	7-9	句子的类型 > 复句 > 递进复句	……，甚至于……	LINK	linking word
+7-9.102	7-9	句子的类型 > 复句 > 选择复句	或……，或……	LINK	frame of linking words
+7-9.103	7-9	句子的类型 > 复句 > 选择复句	宁可／宁愿……，也……	LINK	frame of linking words
+7-9.104	7-9	句子的类型 > 复句 > 选择复句	与其……，不如……	LINK	frame of linking words
+7-9.105	7-9	句子的类型 > 复句 > 选择复句	与其……，宁可／宁愿……	LINK	frame of linking words
+7-9.106	7-9	句子的类型 > 复句 > 转折复句	……，而……（则）……	LINK	linking word
+7-9.107	7-9	句子的类型 > 复句 > 转折复句	……，……倒／反倒……	by words	反倒 ATT
+7-9.108	7-9	句子的类型 > 复句 > 假设复句	倘若／若……，……	LINK	linking word
+7-9.109	7-9	句子的类型 > 复句 > 假设复句	倘若／假设／假使／若……，就／那（么）……	LINK	frame of linking words
+7-9.110	7-9	句子的类型 > 复句 > 假设复句	幸亏……，要不然／不然／要不／否则……	LINK	frame of linking words
+7-9.111	7-9	句子的类型 > 复句 > 条件复句	别管……，都……	LINK	frame of linking words
+7-9.112	7-9	句子的类型 > 复句 > 条件复句	任……，也……	LINK	frame of linking words
+7-9.113	7-9	句子的类型 > 复句 > 因果复句	（因）……，故……	LINK	frame of linking words
+7-9.114	7-9	句子的类型 > 复句 > 因果复句	鉴于……，……	LINK	linking word
+7-9.115	7-9	句子的类型 > 复句 > 因果复句	（由于）……，以致……	LINK	frame of linking words
+7-9.116	7-9	句子的类型 > 复句 > 因果复句	……，以至于……	LINK	linking word
+7-9.117	7-9	句子的类型 > 复句 > 因果复句	之所以……，是因为／是由于……	LINK	frame of linking words
+7-9.118	7-9	句子的类型 > 复句 > 让步复句	固然……，也……	LINK	frame of linking words
+7-9.119	7-9	句子的类型 > 复句 > 让步复句	……固然……，但是／可是／不过……	LINK	frame of linking words
+7-9.120	7-9	句子的类型 > 复句 > 让步复句	即便……，也……	LINK	frame of linking words
+7-9.121	7-9	句子的类型 > 复句 > 让步复句	虽说……，但是／可是／不过……	LINK	frame of linking words
+7-9.122	7-9	句子的类型 > 复句 > 让步复句	纵然……，也……	LINK	frame of linking words
+7-9.123	7-9	句子的类型 > 复句 > 目的复句	……，以……	LINK	linking word
+7-9.124	7-9	句子的类型 > 复句 > 目的复句	……，以免／免得……	LINK	linking word
+7-9.125	7-9	句子的类型 > 复句 > 解说复句	……，也就是说……	LINK	linking word
+7-9.126	7-9	句子的类型 > 复句 > 紧缩复句	（要+）动词+就+动词+个+补语		no linking word, or several clauses
+7-9.127	7-9	句子的类型 > 复句 > 紧缩复句	动词（＋宾语1）＋就＋动词（＋宾语1），别……		no linking word, or several clauses
+7-9.128	7-9	句子的类型 > 复句 > 多重复句	三重或三重以上的复句		no linking word, or several clauses
+7-9.129	7-9	强调的方法	反问句3	by words	何必 ATT, 何苦 ATT, 呢 SFP after 何必/何苦
+7-9.130	7-9	口语格式	（不过／但／可是）话又说回来，……		colloquial format
+7-9.131	7-9	口语格式	X（也）不是，不X也不是		colloquial format
+7-9.132	7-9	口语格式	X也好／也罢，Y也好／也罢		colloquial format
+7-9.133	7-9	口语格式	X了又Y，Y了又X		colloquial format
+7-9.134	7-9	口语格式	X也X不……，Y也Y不……		colloquial format
+7-9.135	7-9	口语格式	别提（有）多X了		colloquial format
+7-9.136	7-9	口语格式	不知X的		colloquial format
+7-9.137	7-9	口语格式	话（说）是这么说，不过／可／可是……		colloquial format
+7-9.138	7-9	口语格式	看／瞧你那（X）样		colloquial format
+7-9.139	7-9	口语格式	看在X的面子上		colloquial format
+7-9.140	7-9	口语格式	哪有X这么Y的/有X这样Y的吗		colloquial format
+7-9.141	7-9	口语格式	什么X的Y的		colloquial format
+7-9.142	7-9	口语格式	说到／想到哪儿去了		colloquial format
+7-9.143	7-9	口语格式	无所谓X不X		colloquial format
+7-9.144	7-9	口语格式	要X有／没X，要Y有／没Y		colloquial format
+7-9.145	7-9	句群 > 按形式分类	带关联词语		beyond the sentence
+7-9.146	7-9	句群 > 按形式分类	不带关联词语		beyond the sentence
+7-9.147	7-9	句群 > 按意义分类	联合关系		beyond the sentence
+7-9.148	7-9	句群 > 按意义分类	偏正关系		beyond the sentence

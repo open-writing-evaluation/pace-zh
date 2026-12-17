@@ -1,0 +1,4 @@
+stanza==1.15.0
+transformers
+rapidfuzz
+pypinyin
