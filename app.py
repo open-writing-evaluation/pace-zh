@@ -353,7 +353,8 @@ def profile(path):
 
 
 # YACLC validation sentence 26037: the two most frequent minimal corrections (with the number of annotators who
-# gave each). Sentences 20915, 9308 and 26797: the most frequent minimal correction, and GPT-6.1 Sol's.
+# gave each). Sentences 20915 and 9308: the most frequent minimal correction, and GPT-6.1 Sol's. Sentence 26797:
+# one annotator's minimal correction, and GPT-6.1 Sol's.
 EXAMPLES = [
     ["日常生活中老人会对美好的传统和智慧教孩子们。", "3", "5 of 9 annotators", "日常生活中老人会把美好的传统和智慧教给孩子们。",
      "2 of 9 annotators", "日常生活中老人会将美好的传统和智慧教给孩子们。", "", ""],
@@ -362,7 +363,7 @@ EXAMPLES = [
     ["我平时不太喜欢说我自己可是我至少要自介绍一下。", "3", "4 of 10 annotators",
      "我平时不太喜欢说我自己，可是我至少要自我介绍一下。",
      "GPT-6.1 Sol", "我平时不太喜欢谈论我自己，可是我至少要自我介绍一下。", "", ""],
-    ["忙不忙，都找到时间做运动！", "3", "2 of 9 annotators", "无论忙不忙，都会找到时间做运动！",
+    ["忙不忙，都找到时间做运动！", "3", "1 of 9 annotators", "无论忙不忙，都会找到时间做运动！",
      "GPT-6.1 Sol", "不管忙不忙，都要找时间做运动！", "", ""],
 ]
 LEVEL_CHOICES = ["not set"] + LEVELS[:7]

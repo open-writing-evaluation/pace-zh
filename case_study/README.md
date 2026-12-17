@@ -30,4 +30,4 @@ Work in an empty folder with these scripts in `scripts/` and the subfolders `dat
 
 **Shared edits.** An edit is shared if at least half of the human annotators made it in their minimal corrections.
 
-**Intervals.** All intervals come from 2,000 paired bootstrap samples of 1,000 sentences each.
+**Intervals.** All intervals are 95% bootstrap intervals over the 1,000 sentences. The paired differences between correctors (`extra.py` part C and `l79_pair.py`) use 2,000 samples. The intervals in `measures.tsv`, those of `f05.py` and that of `extra.py` part A use 1,000 samples.

@@ -39,7 +39,7 @@ Run the steps from the top of this repository. `data/` and `runs/` can be any tw
 | `coverage.py` | a family or alternatives for 57.1% of 2,749 edits (YACLC) and 57.7% of 17,254 (MuCGEC), by operation; 5.4% and 5.9% of these are open | Table 3 |
 | `consistency.py` | same family code in 98.6% of 32,157 pairs (YACLC) and 99.2% of 14,456 (MuCGEC); 99.3% and 99.7% when both are resolved | Section 4.2 |
 | `cherrant.py` | 47.6% of PACE's edits have the same span and replacement text in ChERRANT, and 38.2% lie inside a longer ChERRANT edit | Section 4.1 |
-| `cherrant.py` | multiword edits without a single word class: 19.4% of ChERRANT's edits, 5.1% of PACE's | Section 4.1 |
+| `cherrant.py` | edits without a single word class: 19.4% of ChERRANT's edits, 5.1% of PACE's | Section 4.1 |
 | `cherrant.py` | 99 matched ChERRANT `M:AUX` insertions: ASP 60, STR 27, SFP 7, COMP 2, DEG 1, open 2 | Section 4.1 |
 | `one_per_sentence.py` and the viewer | YACLC and MuCGEC: 3.28 and 3.79 changes per sentence, 33.1% and 33.2% of replacements with a harder word, 4.2% and 4.7% of new words at Level 7-9, 14.8% and 18.6% of grammar points at Level 3 or above, and the shares of the most frequent grammar families | Table 1 |
 

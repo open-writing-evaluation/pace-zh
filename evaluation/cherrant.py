@@ -81,7 +81,7 @@ def no_single_class(label):
 
 c = sum(1 for _, e in cherrant for y in e if no_single_class(y.label))
 p = sum(1 for _, e in pace for x in e if x.label.endswith(":X"))
-print(f"multiword edits without a single word class: ChERRANT {c} ({100 * c / n_ch:.1f}%), "
+print(f"edits without a single word class: ChERRANT {c} ({100 * c / n_ch:.1f}%), "
       f"PACE {p} ({100 * p / n_pace:.1f}%)")
 
 for label in ("M:AUX",):

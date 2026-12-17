@@ -69,7 +69,7 @@ M = {m: sum((ops(llm[k][1].get(j, [])) for k in range(N)), collections.Counter()
 print("B  per 1,000 sentences (human weighted) | " + " ".join(cs.MODELS))
 for key in [("STR", "del"), ("STR", "del_de"), ("STR", "ins"), ("ASP", "ins"), ("ASP", "del"), ("PRON", "ins"), ("PRON", "del"),
             ("MOD", "ins"), ("MOD", "del"), ("LINK", "ins"), ("LINK", "del"), "edits"]:
-    print("   %-16s %6.1f | " % (key, H[key]) + " ".join("%5d" % M[m][key] for m in cs.MODELS))
+    print("   %-16s %7.2f | " % (key, H[key]) + " ".join("%5d" % M[m][key] for m in cs.MODELS))
 wo = collections.Counter()
 for k in range(N):
     refs = meta[k]["refs"]; tot = sum(r["minimal"] for r in refs)
