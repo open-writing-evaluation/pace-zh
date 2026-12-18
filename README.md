@@ -74,7 +74,7 @@ python app.py
 
 ## License
 
-The code is released under the MIT license (`LICENSE`). The data files keep the licenses of their sources, listed in [`DATA_LICENSES.md`](DATA_LICENSES.md); the dictionary file derived from CC-CEDICT is under CC BY-SA 4.0.
+The code is released under the Apache License 2.0 (`LICENSE`). The data files keep the licenses of their sources, listed in [`DATA_LICENSES.md`](DATA_LICENSES.md); the dictionary file derived from CC-CEDICT is under CC BY-SA 4.0.
 
 ## Citation
 

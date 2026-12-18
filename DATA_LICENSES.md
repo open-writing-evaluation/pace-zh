@@ -1,6 +1,6 @@
 # Data files and their licenses
 
-The code is under the MIT license (`LICENSE`). The data files below are derived from other
+The code is under the Apache License 2.0 (`LICENSE`). The data files below are derived from other
 sources and keep those sources' licenses.
 
 | File | Source | License |
