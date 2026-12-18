@@ -79,5 +79,5 @@ The code is released under the Apache License 2.0 (`LICENSE`). The data files ke
 ## Citation
 
 ```
-Mengyang Qiu and Jungyeul Park. 2026. PACE: A Toolkit for Profiling the Proficiency Levels of Corrections to Learner Chinese.
+Mengyang Qiu, Zihao Huang, and Jungyeul Park. 2026. PACE: A Toolkit for Profiling the Proficiency Levels of Corrections to Learner Chinese.
 ```
